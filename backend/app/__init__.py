@@ -1,0 +1,1 @@
+"""Auto Reporter backend application."""
